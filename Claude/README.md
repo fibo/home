@@ -257,12 +257,19 @@ Finally, allow web search.
     ],
 ```
 
-Avoid installing new npm packages, same for `npx`.
+Avoid installing new npm packages, same for `npx` forms that download and run
+external packages.
+A `deny` rule always beats `allow`, so a blanket `Bash(npx *)` deny
+would also block project tools like `npx playwright` or `npx biome`.
+Other `npx` calls fall through to the normal prompt;
+projects can allow them in their own `.claude/settings.json`.
 
 ```json
     "deny": [
       "Bash(npm install *)",
-      "Bash(npx *)",
+      "Bash(npx -y *)",
+      "Bash(npx --yes *)",
+      "Bash(npx create-*)",
 ```
 
 Of course, do not `sudo`!

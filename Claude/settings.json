@@ -62,7 +62,9 @@
     ],
     "deny": [
       "Bash(npm install *)",
-      "Bash(npx *)",
+      "Bash(npx -y *)",
+      "Bash(npx --yes *)",
+      "Bash(npx create-*)",
       "Bash(sudo *)"
     ],
     "ask": [
