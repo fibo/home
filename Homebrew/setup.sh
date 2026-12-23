@@ -15,6 +15,7 @@ brew install jq
 brew install lefthook
 brew install mole
 brew install neovim
+brew install oxfmt
 brew install pyenv
 brew install rclone
 brew install ripgrep

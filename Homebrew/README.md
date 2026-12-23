@@ -154,6 +154,14 @@ Of course [Neovim](https://neovim.io/) is my favourite editor.
 brew install neovim
 ```
 
+### oxfmt
+
+[oxfmt](https://oxc.rs/docs/guide/usage/formatter) is a fast formatter for JavaScript and TypeScript, it supports also other files like JSON, CSS, Markdown, YAML.
+
+```sh
+brew install oxfmt
+```
+
 ### pyenv
 
 Install [Simple Python version management](https://github.com/pyenv/pyenv)
