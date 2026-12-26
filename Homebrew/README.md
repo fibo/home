@@ -238,6 +238,14 @@ It is used by many LSP related tools.
 brew install typescript-language-server
 ```
 
+### Wrangler
+
+[Wrangler](https://developers.cloudflare.com/workers/wrangler/) is the Cloudflare Developer Platform CLI.
+
+```sh
+brew install wrangler
+```
+
 ### z
 
 The [z](https://github.com/rupa/z) util let you _jump around_ quickly to folders

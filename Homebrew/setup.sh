@@ -25,4 +25,5 @@ brew install shfmt
 brew install go-task
 brew install tree
 brew install typescript-language-server
+brew install wrangler
 brew install z
